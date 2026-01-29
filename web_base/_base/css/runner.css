@@ -1,0 +1,103 @@
+:root {
+    --stage-width: 1000px;
+    --jump-height: -200px;
+}
+
+#collision-count {
+    /*border: black 1px solid;*/
+    width: fit-content;
+    height: fit-content;
+    padding-left: 10px;
+}
+
+#collision-counter {
+    position: absolute;
+    background-color: transparent;
+    top: 5px;
+    left: 5px;
+    z-index: 5;
+    width: 400px;
+    height: 60px;
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    /*justify-content: ;*/
+}
+
+.obstacle {
+    position: absolute;
+    bottom: 0;
+    left:400px;
+    z-index: 10;
+}
+
+#progress {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    z-index: 5;
+    width: 200px;
+}
+
+#runner {
+    position: absolute;
+    /*width:  - set in runner.js */
+    /*height:  - set in runner.js */
+    left: 0;
+    top: 0;
+    z-index: 20;
+}
+
+#runner img {
+    position: absolute;
+}
+.scroll_animate {
+    animation: slide 8s linear infinite;
+}
+
+.scrolling-image-container {
+    position: relative;
+    margin: auto;
+    overflow:visible;
+    height:400px ;
+    width: var(--stage-width);
+}
+#wrapper {
+    min-height: 500px;
+    position:relative ;
+    border: 2px solid pink ;
+}
+
+@keyframes block {
+    0% {
+        left: 500px;
+    }
+
+    100% {
+        left: -10px;
+    }
+}
+
+#wrapper {
+
+    background-color: black ;
+}
+
+@keyframes slide {
+    0% {
+        transform: translate(0);
+    }
+    100% {
+        transform: translate(-3840px); /* The image width */
+    }
+}
+
+.runner-animation {
+    animation: runner-jump 1s linear normal;
+}
+
+@keyframes runner-jump {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-200px); } /* Change this to -200px */
+    100% { transform: translateY(0); }
+}

@@ -1,0 +1,87 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="user-scalable=no, width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Matching Terms</title>
+    <link rel="stylesheet" href="../../_base/bootstrap/css/bootstrap.min.css">
+    <link href="../../_base/css/new_block_style.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../_base/css/matching_terms.css">
+    <link href="../game_theme/theme/theme.css" rel="stylesheet" >
+    <script type="module">
+        import {setConfig} from "../../_base/js/matching_terms.js";
+        import * as config from "./matching_terms_config.js";
+        setConfig(config);
+    </script>
+    <style>
+        #dialog-box {
+            background-color: gold ;
+            border: black 2px solid ;
+        }
+        #instructions > h2 {
+            color:white ;
+        }
+
+    </style>
+</head>
+
+<body>
+<div id="wrapper" class="container">
+    <div class="button-row d-none">
+        <div class="col-11">
+            <button class="top me-3 rounded-pill lang lang2 d-none  lang_style" id="lang2button"></button>
+            <button class="top me-3 rounded-pill lang lang1 d-none   lang_style" id="lang1button"></button>
+            <button id="play-audio" class="playButton me-3 mt-1 rounded-pill ">🔊</button>
+        </div>
+        <div class="col-1">
+            <img src="../game_theme/theme/icons/question_mark.png" alt="?" class="d-none" >
+        </div>
+    </div>
+    <div id="main"  >
+
+        <div id="intro" >
+            <div id="instruct" class="bubble correct align-items-center ">
+                <span id="instructionsText"></span>
+
+                <div class="text-center"> <img src="../game_theme/theme/icons/play.png" alt="play" id="play" ></div>
+            </div>
+            <div id="right" class=" p-lg-5 d-none right correct">
+                <span id="rightText"></span>
+                <br/>
+                <img id="next_arrow" src="../game_theme/theme/icons/next.png" alt="next arrow" class="right  d-none">
+            </div>
+            <div id="wrong" class="d-none incorrect p-lg-5 ">
+                <span id="wrongText"></span>
+                <br/>
+                <img id="redo" src="../game_theme/theme/icons/tryagain.png" alt="try again" class="wrong d-none">
+
+            </div>
+
+        </div>
+        <div id="dialog-frame" class="d-none">
+            <div id="dialog-box">
+                <div id="dialog-text">
+                    Select a term  in the FIRST column, then select the definition.
+                </div>
+                <div id="buttons">
+                    <div id="ok-button" class="btn btn-primary">OK</div>
+                </div>
+            </div>
+        </div>
+        <div class="divb hide_on_end d-none" id="game">
+            <form name="f" id="scoreboard" class="p-3">
+                <span class="bold">ANSWER IS: </span>
+                <input class="scorebox" name="out" id="out" type="text"  readonly/>
+                <span class="bold">SCORE:</span>
+                <input class="scorebox" name="score" id="score" type="text" value="0" readonly/>
+            </form>
+            <div id="instructions"></div>
+            <div id="gameboard" class="p-1">
+
+
+            </div>
+    </div>
+    </div>
+</div>
+</body>
+</html>

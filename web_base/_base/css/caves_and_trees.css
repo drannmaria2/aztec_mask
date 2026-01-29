@@ -1,0 +1,148 @@
+
+button {
+    font-size: 1em;
+    padding:0.5%;
+}
+
+.cell {
+    position: relative;
+    border: 1px solid black;
+    width: 6.6%;
+    box-sizing: border-box;
+    height: 14%;
+    display: inline-block;
+    text-align: center;
+    vertical-align: middle;
+
+}
+.cell img {
+    max-height: 100%;
+    max-width: 99%;
+}
+#container {
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 1px solid black;
+    height: var(--screen-height);
+    width: var(--screen-width);
+    padding:1px 20px;
+}
+
+#correctDiv {font-size: 2em;  padding: 2%;}
+#dice {
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+#dice2 {
+    border: solid 1px black;
+    width: 40px;
+    height: 40px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+}
+
+#character1 {
+    left: 70%;
+    height: 50%;
+}
+
+#character2
+{
+    left: 30%;
+    height: 50%;
+}
+
+input:not([type=submit]):not([type=file]) {
+    background-color: #ddffff;
+    border-color: black;
+}
+#instructionText {
+    position: relative; /* So we can position arrow button inside */
+    background-color: white;
+    top: 5% ;
+    padding: 2%;
+    margin-top: 2%;
+}
+#next { position: absolute ;
+    bottom: 2%;
+    right:0 ;
+}
+
+.out {
+    height: 22%;
+    border: 1px solid black;
+    position: relative;
+    left: 2.5%;
+    width: 95%;
+    background-color: white;
+    padding: 1%;
+}
+
+
+
+
+
+
+#preface {
+    position:relative;
+    top: 10%;
+    background-color: white;
+    padding: 1%;
+    font-size: 1.5em;
+    text-align: center;
+}
+#stage {
+    position: relative;
+    width: 95%;
+    height: 68%;
+    left:2.5%;
+    top:1%;
+
+}
+
+
+
+
+
+
+#title-text {
+    font-size: 3em;
+    text-align: center;
+    color: rebeccapurple;
+}
+
+
+    #instructionText {
+        font-size:1.4em;
+    }
+
+    .game-icon {
+        width:5%;
+    }
+
+
+#goArrow {
+    position: absolute;
+    width: 10%;
+    right: 2%;
+    bottom: 2%;
+}
+
+
+
+#top-container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+    overflow: hidden;
+}
+
+
+
+#player-piece {
+    position: absolute;
+    z-index: 50;
+    top: 0;
+    left: 5px;
+}

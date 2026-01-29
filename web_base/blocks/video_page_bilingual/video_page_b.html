@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <title></title>
+    <link href="../../_base/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="../../_base/css/new_block_style.css" />
+    <link href="../game_theme/theme/theme.css" rel="stylesheet" >
+    <script type="text/javascript" src="../../_base/js/jquery.min.js"></script>
+    <script type="module">
+        import * as config from "./video_config_b.js";
+        import * as video_page from "../../_base/js/video_page.js";
+        video_page.setConfig(config);
+    </script>
+    <style>
+        #play_button {
+            bottom:5% ;
+        }
+    </style>
+
+</head>
+
+<body>
+<div id="wrapper" class="container d-flex  justify-content-center position-relative ">
+    <div id="layer1" >
+
+    </div>
+    <div id="layer2" class="container">
+        <div class="button-row row  ">
+            <div class="col-11">
+
+                <img src="images/english.png" alt="English" class="lang2 lang lang_style  d-none" id="lang2_button">
+                <img src="images/espanol.png" alt="espanol" class=" lang lang1 lang_style" id="lang1_button">
+
+                <button id="play-audio" class="playButton me-3 mt-1 rounded-pill ">🔊</button>
+            </div>
+            <div class="col-1">
+                <img src="../game_theme/theme/icons/question_mark.png" alt="?" class="d-none">
+            </div>
+        </div>
+        <div id="main" class="row mt-0 g-0 align-items-center">
+            <video class="col" tabindex="0">
+                <source type="video/mp4" src="">
+            </video>
+        </div>
+        <div  id="play_button">
+            <span class="lang1" id="play1"></span>
+            <span class="lang2 d-none" id="play2"></span>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

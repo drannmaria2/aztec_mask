@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hangman game</title>
+    <script type="module">
+        import * as hangman from "./js/hangman.js";
+        import * as config from "./hangman_config.js";
+
+        hangman.setConfig(config);
+    </script>
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        #instruct {font-size: 24px; }
+    </style>
+    <link rel="stylesheet" href="css/hangman.css">
+    <link rel="stylesheet" href="../../_base/css/dialog.css">
+</head>
+
+<body>
+<div id="container">
+    <div class="wrapper dialog-wrapper">
+        <p id="instruct">Click a letter or click hint.
+            <button id="hint" class="lft">Hint</button>
+        </p>
+    </div>
+    <div class="wrapper">
+        <div id="buttons">
+        </div>
+
+        <div id="hold">
+        </div>
+        <p id="mychances"></p>
+
+        <div id="stickman"><img id="stickman-image"></div>
+        <p id="clue">Clue -</p>
+        <button id="play-again" class="end-buttons">Play again</button>
+        <button id="continue" class="end-buttons">Continue</button>
+    </div>
+</div>
+</body>
+</html>

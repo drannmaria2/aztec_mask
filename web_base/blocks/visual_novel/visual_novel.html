@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Intro</title>
+
+
+  <!-- Bootstrap CSS -->
+  <link href="../../_base/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../../_base/css/new_block_style.css">
+  <link href="../../_base/css/vn_grid.css" rel="stylesheet" >
+  <link href="../game_theme/theme/theme.css" rel="stylesheet">
+  <script type="module">
+    import * as config from "./vn_config.js";
+    import * as visual_novel from "../../_base/js/vn_grid.js";
+
+    visual_novel.setConfig(config);
+  </script>
+  <style>
+
+    .grid-container {
+      display: grid ;
+      margin: auto ;
+      grid-template-rows: 5px calc(var(--screen-height) - var(--caption-height) - 5px)  var(--caption-height) ;
+    }
+  </style>
+
+</head>
+<body>
+<div id="wrapper" class="grid-container " >
+  <header class="row b-row ">
+    <button id="play-audio" class="playButton me-3 mt-1 rounded-pill d-none">🔊</button>
+
+  </header>
+
+
+  <div id="v-main" class = " row">
+
+  </div>
+  <div  id="gn-caption-container" class=" row  align-items-center ">
+    <div class="col-1 " id="back-col" >
+      <div id="back" class="button_style fs-2 pb-2 d-none">&#8592;<br/></div>
+    </div>
+    <div id="gn-caption" class="col-10 align-items-center ">
+      <div id="text" class="ps-1">
+        <span class="lang1"></span>
+        <span class="lang2 d-none"></span>
+      </div>
+
+    </div>
+    <div class="col-1 " id="next-col" >
+      <div id="next" class="button_style fs-2 pb-2">&#8594;<br/></div>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+
+
+
+
+</body>
+</html>

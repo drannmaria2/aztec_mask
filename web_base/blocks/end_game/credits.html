@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Title</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script type="module">
+        import * as config from "./end_game_config.js";
+        import {set_config} from "../../_base/js/level_up.js";
+        set_config.setConfig(config);
+    </script>
+  <link href="../../_base/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../_base/css/new_block_style.css">
+    <link rel="stylesheet" href="../../_base/css/level_up.css">
+    <link href="../game_theme/theme/theme.css" rel="stylesheet" >
+
+    <style>
+      #center_div {
+        left: 15% ;
+      }
+
+    p { font-size: 2vh; }
+    </style>
+
+</head>
+<body>
+<div id="wrapper" class="container d-flex   pt-2">
+    <div id="layer2">
+        <div class="button-row invisible ">
+            <div class="col-11">
+                <button class="top me-3 rounded-pill lang lang2 d-none  lang_style" id="lang2button"></button>
+                <button class="top me-3 rounded-pill lang lang1   lang_style" id="lang1button">Language 1</button>
+                <button id="play-audio" class="playButton me-3 mt-1 rounded-pill ">🔊</button>
+            </div>
+            <div class="col-1">
+                <img src="../game_theme/theme/icons/question_mark.png" alt="?" class="d-none">
+            </div>
+        </div>
+        <div id="main" class="row mt-0 g-0 ">
+
+    <img id="level_up_img" src="images/background.jpg" alt="">
+    <div id="center_div" class="bubble">
+      <h1> Credits</h1>
+
+        <div id="contributors">
+
+        </div>
+
+
+        <a href="end_game.html"><img src="../game_theme/theme/icons/back.png" alt="back" id="go_back"></a>
+
+    </div>
+
+
+
+
+    <audio id="audio1" src=""></audio>
+
+        </div>
+</div>
+</body>
+</html>

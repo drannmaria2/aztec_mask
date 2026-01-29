@@ -1,0 +1,84 @@
+﻿body{
+  font-family:sans-serif;
+  font-weight:bold;
+  font-size:16pt;
+}
+
+/* Topmatter */
+.topmatter {
+    height:210px;
+}
+.bottommatter{
+    background:#f1f1f1;
+    height:auto;
+}
+
+/* For the left 'Guess A Letter!' and 'Guessed Letter' boxes. */
+.side-container {
+    text-align:center;
+}
+.container-title {
+    color:#6f5a2d;
+}
+.input-area {
+    width:75px;
+    height:31px;
+    margin:auto;
+    padding:3pt;
+    border: 1px #6f5a2d solid;
+    -moz-border-radius:15px;
+    -webkit-border-radius:15px;
+    border-radius:15px;
+    background:#ebe2ce;
+}
+#letter-input {
+    border:1px #6f5a2d solid;
+    width:20pt;
+    font-size:14pt;
+    text-align:center;
+}
+.guessed-letter {
+    color:#792c15;
+}
+
+/* Word Box */
+.word-box {
+    width:250px;
+    margin:auto;
+    margin-top:25px;
+    text-align:center;
+}
+.word-display {
+    background:#ebe2ce;
+    border:1px #6f5a2d solid;
+    height:31px;
+    padding:3pt;
+    -moz-border-radius:15px;
+    -webkit-border-radius:15px;
+    border-radius:15px;
+}
+.shown-letter {
+    border-bottom: 3px #000 solid;
+    padding: 0 2px;
+    margin: 0 2px;
+    color:#1c2025;
+}
+
+/* Hangman Area */
+.hang-container {
+    margin-top:-10px;
+    margin-right: 90px;
+    width:200px;
+    height:205px;
+    float:right;
+}
+
+/* Crow Area*/
+.hide{
+    display: none;
+}
+
+.crowbox{
+    width: 100px;
+    height: 69px;
+}

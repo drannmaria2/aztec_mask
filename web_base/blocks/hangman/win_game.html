@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html>
+<head lang="en">
+    <meta charset="UTF-8">
+    <link href='../fonts/ShadowsIntoLight.ttf' rel='stylesheet' type='text/css'>
+    <link rel="stylesheet" type="text/css" href="../js_libraries/jquery-ui/jquery-ui.min.css" />
+    <link rel="stylesheet" type="text/css" href="../css/game.css" />
+    <script type="text/javascript" src="../js_libraries/jquery.min.js"></script>
+    <script type="text/javascript" src="../js_libraries/jquery-ui/jquery-ui.min.js"></script>
+    <script src="../scripts/typewriter.js"></script>
+
+    <script type="text/javascript" src="../scripts/common_functions.js"></script>
+
+    <style>
+
+
+        .indent50 {
+             margin-left: 15px;
+            margin-right: 10px;
+            padding-left: 15px;
+            ;
+        }
+        #container {   font-family: 'Noto';
+         background-image: url(../game_art/class_book_on_desk.jpg) ; background-repeat: no-repeat;}
+        #girl{ position: absolute; left:200px; top:160px;}
+        #text1{background-color: white; color: black; padding: 5px; position: absolute; top:540px;
+            width: 500px; font-size: 32px; z-index: 5; height: 110px;
+            left: 180px;}
+       </style>
+</head>
+<body>
+    <div id="container" class="green">
+       <img src="../game_art/girl_top_correct.gif" alt="girl" id="girl" >
+
+        <div class="indent50" id="text1">
+
+                <span class="thought1"></span>
+
+                <span class="spanish noshow"></span>
+
+                <p></p>
+
+
+
+            </div>
+
+        <div id="arrow">
+            <a href="../endlevel3.html"><img src="../game_art/next_arrow.png" alt="next arrow" /></a>
+        </div>
+
+        <button class="language english" id="eng_button"><img src="game_art/espanol.png" /></button>
+                    <button class="noshow language spanish" id="span_button"><img src="game_art/english.png" /></button>
+                            <audio>
+            <source id="audio1" data-src="" type="audio/mpeg" />
+        </audio>
+
+    </div>
+    <script>
+
+        $('.thought1')
+            .typeIt(' Yay! I won!', 0.06, 'text')
+            .pauseIt(0.5)
+            .typeIt(' ', 0, 'text')
+            .hideCursor();
+
+    </script>
+</body>
+</html>
