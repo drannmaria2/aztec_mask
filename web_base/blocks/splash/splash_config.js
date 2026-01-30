@@ -5,13 +5,13 @@
  */
 
 const options = {
-    completionURL: "blocks/next_block/next_block.html", // URL to proceed to after the last screen
-    bkImage: "blocks/splash/images/level_up.jpg", //NOTE THAT YOU NEED TO USE blocks/splash/images/ if it is in this folder ;
-    bkImageAlt: "turtle at edge of water",
-    titleText: "Minnesota Turtles",
+    completionURL: "blocks/video_page_bilingual/video_page_b.html", // URL to proceed to after the last screen
+    bkImage: "blocks/splash/images/splash.jpg", //NOTE THAT YOU NEED TO USE blocks/splash/images/ if it is in this folder ;
+    bkImageAlt: "Aztec soldier in eagle mask in front of a pyramid, with title Masks of the Aztecs",
+    titleText: "",
     // FOR TITLE AS AN IMAGE, include image tag in quotes above,
     titleColor: "", // Enter title color here if color other than black is desired ;
-    level_up_sound: "blocks/game_theme/theme/audio/splash.mp3"
+    level_up_sound: "blocks/game_theme/theme/audio/ominous.mp3"
 };
 
 export {

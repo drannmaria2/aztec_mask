@@ -1,8 +1,7 @@
 const options = {
     completionURL: "../next_block/next_block.html", // URL to proceed to after the video,
-    title: "Medians and Pyramids", // If this is present, a title page is show with this text.
-    title2: "Medianas y Pirámides", // If there is a title, include it in the second language here.
-    bkImage: "images/mayan1.jpg", // Background image for start page
+
+    bkImage: "../../images/backgrounds/view_through_wall.jpg", // Background image for start page
     main_dimensions: {width: 1024, height: 576},
     play1: "<img src='../game_theme/theme/icons/play.png' alt='play'>",
     play2: "<img src='../game_theme/theme/icons/play.png' alt='jugar'>",
@@ -21,9 +20,7 @@ const options = {
 // which is used if there are two videos with different soundtracks
 
 const video = {
-    file: "videos/find_median_muted.mp4",
-    audio1: "audio/find_median_eng.mp3",
-    audio2: "audio/find_median_sp.mp3",
+    file: "begin.mp4",
 };
 
 export {options, video};
