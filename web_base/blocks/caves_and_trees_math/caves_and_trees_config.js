@@ -44,8 +44,9 @@ const squares = [
     {
         id: "rock",
         instruction_text: "Answer a math question to continue.",
-        landing_text: "You have tripped on a rock. Take a break and answer a math question to continue!",
-        image: "images/smalls/rock2.png",
+        landing_text: "This mask requires wisdom. Take a break and answer a math question to continue!",
+        // image: "images/smalls/rock2.png",
+        image: "images/mask-d.png",
         alt: "rock",
         square_type: 1, // obstacle 1 (do a problem to proceed),
         action: "problem-1"
@@ -53,8 +54,9 @@ const squares = [
     {
         id: "tree",
         instruction_text: "Your character advances to the next row.",
-        landing_text: "You have landed on a tree. You get to climb up to the next row!",
-        image: "images/smalls/tree.png",
+        // landing_text: "You have landed on a tree. You get to climb up to the next row!",
+        landing_text: "This mask allows you to climb up to the next row!",
+        image: "images/mask-b.png",
         alt: "tree",
         square_type: 2, // ladder (go up one row)
         sound: "audio/go_up.mp3",
@@ -63,8 +65,9 @@ const squares = [
     {
         id: "fire",
         instruction_text: "Answer a harder math question. If you get it right you will move double on the next roll.",
-        landing_text: "You have landed on a campsite. Answer a harder math question to advance double on the next roll!",
-        image: "images/smalls/fire.png",
+        landing_text: "This mask challenges you. Answer a harder math question to advance double on the next roll!",
+        // image: "images/smalls/fire.png",
+        image: "images/mask-c.png",
         alt: "Image of a fire",
         square_type: 3, // obstacle 2 (do a harder problem to proceed)
         sound: "audio/fire.mp3",
