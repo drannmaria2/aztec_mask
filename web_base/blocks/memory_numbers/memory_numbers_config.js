@@ -4,7 +4,7 @@ const options = {
     timeLimitInSeconds: 60,
     backgroundImage: "images/bark-bg.jpg", // Optional. This image will be the background of the screen if provided;
     backgroundSound: "audio/one_minute_sound.mp3",
-    cardBackImage: "images/mask.png",
+    cardBackImage: "images/mask-2.png",
     successText: "You win!"
 };
 
