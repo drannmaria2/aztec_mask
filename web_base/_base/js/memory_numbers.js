@@ -41,8 +41,8 @@ function startGame() {
             .then(() => {window.location.reload()});
         $(".dialog7gen").css("border-radius","20px") ;
     }
-        countdown() ;
 
+    countdown() ;
 
     /* END OPTIONAL TIMER SECTION */
 
@@ -50,8 +50,6 @@ function startGame() {
     function timeout(ms) {
         return new Promise(resolve => setTimeout(resolve, ms));
     }
-
-
 
     const generateDivisionProblems = () => {
 
@@ -71,29 +69,36 @@ function startGame() {
         ]);
     };
 
-        const cards = generateDivisionProblems();
-        let flippedCards = [];
-        let matchedPairs = 0;
+    const cards = generateDivisionProblems();
+    let flippedCards = [];
+    let matchedPairs = 0;
 
-
-        const createBoard = () => {
+    const createBoard = () => {
         const gameBoard = document.getElementById('game-board');
         let shuffledCards = getShuffledArray(cards);
-            shuffledCards.forEach(card => {
+        shuffledCards.forEach(card => {
             const cardElement = document.createElement('div');
             cardElement.classList.add('card');
             cardElement.dataset.value = card.value;
             cardElement.dataset.pair = card.pair;
-            cardElement.addEventListener('click', flipCard);
+            // cardElement.addEventListener('click', flipCard);
+            $(cardElement).on("click", flipCard);
+            addCardBack(cardElement);
             gameBoard.appendChild(cardElement);
-            });
-        };
+        });
+    };
 
+    function addCardBack(card) {
+        if ("cardBackImage" in options) {
+            $(card).append(`<img class="card-back-image" src="${options.cardBackImage}" alt="back of card" >`);
+        }
+    }
 
-
-        const flipCard = event => {
-        const card = event.target;
+    const flipCard = event => {
+        const card = event.delegateTarget;
         if (card.classList.contains('flipped')) return;
+        const $img = $(card).children("img");
+        $img.css("display", "none");
         if (flippedCards.length < 2) {
             card.innerHTML = card.dataset.value;
             card.classList.add('flipped');
@@ -102,51 +107,52 @@ function startGame() {
 
 
         if (flippedCards.length === 2) {
-        setTimeout(checkMatch, 1000);
+            setTimeout(checkMatch, 1000);
         }
-        };
+    };
 
-
-
-        const checkMatch = () => {
+    const checkMatch = () => {
         const [card1, card2] = flippedCards;
 
         if (card1.dataset.pair === card2.dataset.value || card2.dataset.pair === card1.dataset.value) {
-        matchedPairs++;
-        document.getElementById('matches').innerText = matchedPairs.toString();
-        if (matchedPairs === 5) {
-            dialog.showDialog(
-                "<h1>"+ successText + "</h1> ",
-               () => {window.location.href = options.completionURL});
+            matchedPairs++;
+            document.getElementById('matches').innerText = matchedPairs.toString();
+            if (matchedPairs === 5) {
+                dialog.showDialog(
+                    "<h1>"+ successText + "</h1> ",
+                    () => {window.location.href = options.completionURL});
+            }
+        } else {
+            card1.textContent = '';
+            card2.textContent = '';
+            card1.classList.remove('flipped');
+            card2.classList.remove('flipped');
+            addCardBack(card1);
+            addCardBack(card2);
         }
-    } else {
-        card1.textContent = '';
-        card2.textContent = '';
-        card1.classList.remove('flipped');
-        card2.classList.remove('flipped');
-    }
         flippedCards = [];
     };
     createBoard() ;
     audio.playAudioFile(audioFile) ;
 }
+
 // Use the values assigned in the config.js file in the options object ;
 $(() => {
     setConfigHandler. then((config)=>{
         options = config.options ;
-       mathProblem = getMathProblemGenerator(config.mathProblems.problems);
+        mathProblem = getMathProblemGenerator(config.mathProblems.problems);
 
-       const instructDiv = document.getElementById("instructionsText");
+        const instructDiv = document.getElementById("instructionsText");
         instructDiv.innerHTML = config.options.instructionsPage1 ;
         $("#play").on("click", ()=>{
             const instructions = document.querySelector("#instructions1") ;
             audioFile =  config.options.backgroundSound ;
             if (config.options.backgroundImage) {
                 $("#wrapper").css("background-image", "url(" + config.options.backgroundImage + ")");
-                }
+            }
             instructions.remove() ;
             startGame() ;
-     });
+        });
     });
 
 });
