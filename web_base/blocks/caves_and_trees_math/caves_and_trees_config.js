@@ -15,13 +15,13 @@ const characters = [
         id: "girl",
         image: "images/xitlali.png",
         alt: "Xitlali - girl dressed in white Aztec clothes",
-        piece_image: "images/smalls/blank_girl.png"
+        piece_image: "images/smalls/player_female.png"
     },
     {
         id: "boy",
         image: "images/jose.png",
         alt: "Jose - boy dressed in white Aztec clothes wearing red amulet",
-        piece_image: "images/smalls/blank_boy.png"
+        piece_image: "images/smalls/player_idle_right.png"
     },
 ];
 
