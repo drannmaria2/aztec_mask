@@ -23,6 +23,9 @@ body {
     border: 1px solid black ;
     color: white ;
 }
+.button_style {
+    background-color: darkgrey;
+}
 
 .correct {
     background-color: #A6EC99;
@@ -76,7 +79,7 @@ body {
    color: white;
     border: 5px black solid;
     user-select: none;
-    background-color: deepskyblue;
+    background-color: darkgrey;
 }
 #title_div {
     background-color: #E2D9D1;

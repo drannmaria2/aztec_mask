@@ -25,11 +25,11 @@ const screens = [
     },
     // SCREEN 3
     {
-        txt1: "Then, we met some Aztec god-king ..",
+        txt1: "Then, we found ourselves 800 years in the past and met some Aztec god-king ..",
         bg_img: "images/scene3.jpg",
     },
     {
-        txt1: "... and we ended up running into this pyramid to escape some soldiers. I know, Jose, haven't you ever heard oa rhetorical question?",
+        txt1: "I know, Jose, .. and we ended up running into this pyramid to escape some soldiers. Haven't you ever heard of a rhetorical question?",
         bg_img: "images/scene4.jpg",
     },
     {
@@ -39,6 +39,7 @@ const screens = [
     // SCREEN 4
     {
         txt1: "What should Jose and Xitlali do?",
+        bg_img: "images/background_choice.jpg",
         decision: [
             {
                 // Decision button 1
