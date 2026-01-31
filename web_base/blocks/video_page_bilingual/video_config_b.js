@@ -1,5 +1,5 @@
 const options = {
-    completionURL: "../next_block/next_block.html", // URL to proceed to after the video,
+    completionURL: "../got_here/got_here.html", // URL to proceed to after the video,
 
     bkImage: "../../images/backgrounds/view_through_wall.jpg", // Background image for start page
     main_dimensions: {width: 1024, height: 576},
