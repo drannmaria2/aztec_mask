@@ -6,11 +6,11 @@
 
 const options = {
 
-    bkImage: "images/level_up.jpg", //NOTE THAT YOU NEED TO USE blocks/splash/images/ if it is in this folder ;
-    bkImageAlt: "lake at edge of woods",
-    titleText: "<h1 class='display-1'>Level up!</h1>", // Enter text or html here ;
+    bkImage: "images/aztec_fighting_tribe.jpg", //NOTE THAT YOU NEED TO USE blocks/splash/images/ if it is in this folder ;
+    bkImageAlt: "Aztec soldiers fighting with soldiers from another tribe",
+    titleText: "<h1>Oh, no! The Aztecs are fighting another tribe and you're right in the middle.</h1>", // Enter text or html here ;
     titleColor: "", // Enter title color here ;
-    level_up_sound: "../../audio/splash.mp3",
+    level_up_sound: "../../audio/crowd.mp3",
     completionURL: "../next_block/next_block.html", // URL to proceed to after continue button is clicked.
 };
 export {

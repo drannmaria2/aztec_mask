@@ -8,7 +8,8 @@ const options = {
     autoPlayAudioOnNewScreen: false,
     completionURL: "../next_block/next_block.html", // URL to proceed to after the last screen
     title: "Inside the pyramid", // If this is present, a title page is show with this text.
-    titleImage: "images/title_pyramid_inside.jpg", // Background image for title
+    titleImage: "images/title_pyramid_inside.jpg",
+    alt: "Tunnel in interior of pyramid" ,// Background image for title
          hasBackButton: true,
 };
 
@@ -17,6 +18,7 @@ const screens = [
     {
     txt1: "How do we keep getting in these predicaments?",
       bg_img: "images/scene1.jpg",
+        alt: "boy and girl wearing traditional Aztec clothes, inside a pyramid"
 
 },      // SCREEN 2
     {

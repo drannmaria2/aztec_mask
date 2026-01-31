@@ -1,5 +1,5 @@
 const options = {
-    instructionsPage1: "<h3>Click on a card and then click on its match. You have 60 seconds to find them all.</h3>" ,
+    instructionsPage1: "<h3>Click on a card and then click on its match. Find them all in 60 seconds to open the dooer.</h3>" ,
     completionURL: "../next_block/next_block.html",
     timeLimitInSeconds: 60,
     backgroundImage: "images/bark-bg.jpg", // Optional. This image will be the background of the screen if provided;

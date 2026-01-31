@@ -1,8 +1,8 @@
 
 const options = {
     completionURL: "../next_block/next_block.html" ,
-    title: "Caves and Trees",
-    background_image: "images/mountain_background.jpg",
+    title: "Maze of masks",
+    background_image: "images/view_through_wall.jpg",
     win_image: "", //OPTIONAl . use ""  if no win image.
     blank_image: "images/smalls/blank.png",
     dice_roll_sound: "audio/diceroll.mp3",
@@ -55,9 +55,9 @@ const squares = [
         id: "tree",
         instruction_text: "Your character advances to the next row.",
         // landing_text: "You have landed on a tree. You get to climb up to the next row!",
-        landing_text: "This mask allows you to climb up to the next row!",
-        image: "images/mask-b.png",
-        alt: "tree",
+        landing_text: "You found a ladder that lets you go up the next level of the pyramid",
+        image: "images/ladder.png",
+        alt: "ladder",
         square_type: 2, // ladder (go up one row)
         sound: "audio/go_up.mp3",
         action: "move-up"
@@ -66,9 +66,8 @@ const squares = [
         id: "fire",
         instruction_text: "Answer a harder math question. If you get it right you will move double on the next roll.",
         landing_text: "This mask challenges you. Answer a harder math question to advance double on the next roll!",
-        // image: "images/smalls/fire.png",
         image: "images/mask-c.png",
-        alt: "Image of a fire",
+        alt: "Aztec mask",
         square_type: 3, // obstacle 2 (do a harder problem to proceed)
         sound: "audio/fire.mp3",
         action: "problem-2"
@@ -76,9 +75,9 @@ const squares = [
     {
         id: "cave",
         instruction_text: "Your character gets sent back to the previous row.",
-        landing_text: "You fell in a cave. Sorry, you fell back down to the previous row!",
+        landing_text: "You fell in trap door. Sorry, you fell back down to the previous row!",
         image: "images/smalls/hole.png",
-        alt: "cave",
+        alt: "hole",
         square_type: 4, // hole (go down one row)
         sound: "audio/falling.mp3",
         action: "move-back"
