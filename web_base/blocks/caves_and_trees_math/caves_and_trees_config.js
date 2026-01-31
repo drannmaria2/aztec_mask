@@ -13,14 +13,14 @@ const options = {
 const characters = [
     {
         id: "girl",
-        image: "images/angie_med.png",
-        alt: "Image of a girl",
+        image: "images/xitlali.png",
+        alt: "Xitlali - girl dressed in white Aztec clothes",
         piece_image: "images/smalls/blank_girl.png"
     },
     {
         id: "boy",
-        image: "images/sam_med.png",
-        alt: "Image of a boy",
+        image: "images/jose.png",
+        alt: "Jose - boy dressed in white Aztec clothes wearing red amulet",
         piece_image: "images/smalls/blank_boy.png"
     },
 ];
