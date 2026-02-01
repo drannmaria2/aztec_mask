@@ -9,19 +9,20 @@ const options = {
 
     // If you want a title page, at least one of the following two keys, title and titleImage, must be present in options.
     // If both are missing, the first page in "screens" will be the first thing shown.
-    title: "My visual novel", // This text will be shown superimposed over "titleImage. If "title" is not present, only the image will be shown.
-    titleImage: "images/screen1.jpg", // Background image for title
+    title: "Surprise!", // This text will be shown superimposed over "titleImage. If "title" is not present, only the image will be shown.
+    titleImage: "images/tile.jpg", // Background image for title
     hasBackButton: true
 };
 
 const screens = [
     {
-        txt1: "the first screen", // Include ONE or TWO lines of text.
+        txt1: "Hey, isn't that Sergio, from our school! What are you doing here?", // Include ONE or TWO lines of text.
+        alt: "Xitlali and Jose are staring at a boy wearing sunglasses and using a white cane. He is in modern clothes",
         audio1: "audio/scr1_eng.m4a",
-        bg_img: "images/screen2.jpg"
+        bg_img: "images/scene1.jpg"
     },
     {
-        txt1: "the second screen",
+        txt1: "Well, I was in history class and Mr. Gonzalez said not to touch a book, but I was curious so ...",
         bg_img: "images/screen4.jpg",
         audio1: "audio/scr2_eng.m4a",
     },
